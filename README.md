@@ -1,6 +1,8 @@
 # fusion360_draw_edges
 Add-on for fusion 360 which draws BREP edges even when "shaded" visual style is enabled. Suitable for reviewing BREPs and mesh simultaneously in one scene.
 
+![Before and after enabling BRep Edges in Fusion’s Shaded view. The plate edges become visible while the scan stays shaded.](./docs/before-after.jpg)
+
 ## Installation
 
 1. On GitHub, select **Code → Download ZIP** and extract the archive to a permanent location. You can also clone the repository.
