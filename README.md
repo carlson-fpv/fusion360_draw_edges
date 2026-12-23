@@ -15,6 +15,8 @@ Fusion links to the folder you selected. If you move it, repeat steps 2–5 to l
 
 ## Show or hide BRep edges
 
-In the **Design** workspace, make the mesh and the BRep bodies visible. Press **S**, search for **BRep Edges**, and run the command. Fusion switches to **Shaded** and draws the edges of visible solids and surfaces while keeping the mesh triangles hidden.
+In the **Design** workspace, open **Utilities → Add-Ins** and click **BRep Edges**. Fusion switches to **Shaded** and outlines visible solids and surfaces. The scan stays shaded without triangle edges.
 
-Run **BRep Edges** again to hide the outlines. The view stays in **Shaded** mode. If you edit a body, move a component, or change visibility, toggle the outlines off and back on to refresh them.
+You can turn on the overlay before creating your first solid. For example, use **Extrude → New Body** and click **OK**. The new edges appear when the command finishes. The overlay does not update during a live preview.
+
+Click **BRep Edges** again to hide the outlines. The view stays in **Shaded** mode. If changing visibility in the Browser leaves stale outlines, toggle the overlay off and on.

@@ -7,7 +7,7 @@
     "": "BRep Edges — toggle outlines of visible solids and surfaces in Shaded, leaving scan meshes unlined.",
     "ru": "BRep Edges — показать или скрыть рёбра видимых тел и поверхностей в Shaded без сетки скана."
   },
-  "version": "1.0.0",
+  "version": "1.1.0",
   "runOnStartup": false,
   "supportedOS": "windows|mac",
   "editEnabled": true,
